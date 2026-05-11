@@ -301,4 +301,4 @@ Contributions are welcome! Please ensure all tests pass before submitting a PR.
 
 ---
 
-Built with ❤️ for decentralized communities
+Built with love for decentralized communities
